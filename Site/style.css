@@ -1,0 +1,241 @@
+body {
+    font-family: Arial;
+    margin: 0;
+    background: #f5f5f5;
+
+}
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    
+    background: white;
+    padding: 20px 5%;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+
+}
+nav a {
+    margin: 0 10px;
+    text-decoration: none;
+    color: black;
+}
+header button, .card button {
+    background: orange;
+    border: none;
+    padding: 12px 25px;
+    color: white;
+    border-radius: 50px;
+    background-color: #ff6a00;
+    font-weight: bold;
+    transition: 0.3s;
+    cursor: pointer;
+
+}
+header button:hover, .card button:hover {
+    background-color: #e65f00;
+    transform: translateY(-2px);
+}
+header {
+    background: rgba(255, 255, 255, 0.8);
+    backdrop-filter: blur(10px);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    border-bottom: 1px solid rgba(0, 0, 0, 0.05);
+}
+.banner { 
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 50px 10%;
+}
+.banner img {
+    border-radius: 10px;
+}
+.img-banner {
+    width: 400px;
+    border-radius: 20px;
+}
+.texto button{
+    margin: 5px;
+    padding: 10px;
+}
+.zap {
+    background: #23cc61;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 50px;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    animation: pulsar 2s infinite;
+    cursor: pointer;
+}
+@keyframes pulsar {
+    0% { box-shadow: 0 0 0 0 rgba(36, 214, 101, 0.7);}
+    70% { box-shadow: 0 0 0 10px rgba(37, 211, 102, 0);}
+    100% { box-shadow: 0 0 0 0 rgba(37, 211, 102, 0);}
+
+}
+.produtos {
+    display: flex;
+    justify-content: center;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+    padding: 30px;
+
+}
+.card {
+    background: #fff;
+    padding: 25px;
+    border-radius: 20px;
+    text-align: center;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+    transition: 0.3s;
+    border: 1px solid #eee;
+
+
+}
+.card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 40px rgba(255, 102, 0, 0.2);
+}
+.card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin-bottom: 15px;
+}
+.card button {
+    background: orange;
+    color: white;
+    border: none;
+    padding: 10px;
+
+}
+.final {
+    background: orange;
+    color: white;
+    text-align: center;
+    padding: 40px;
+
+}
+footer {
+    background: black;
+    color: white;
+    text-align: center;
+    padding: 10px;
+}
+button {
+    cursor: pointer;
+    transition: 0.3s;
+}
+button:hover {
+    opacity: 0.8;
+    transform: scale(1.05ss);
+}
+h1{
+    font-size: 2.5rem;
+    font-weight: bold;
+}
+p{
+    color: #666;
+}
+.btn-principal {
+    background: #ff5a1f;
+    color: #fff;
+    padding: 12px 24px;
+    border-radius: 8px;
+}
+.btn-principal:hover {
+    background: #e14e1c;
+
+}
+.btn-whatsapp {
+    background: #25d366;
+    color: white;
+}
+.container {
+    width: 100%;
+    height: 100dvh;
+    padding: 0 16px;
+}
+@media (max-width: 768px) {
+    .produtos {
+        flex-direction: column;
+        align-items: center;
+    }
+    .banner {
+        flex-direction: column;
+        text-align: center;
+    }
+    header {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    padding: 10px 20px;
+}
+    #btnpecaagora {
+    padding: 12px 25px;
+    font-size: 18px;
+}
+    #carrinho {
+    margin: 0 auto; 
+    left: auto;
+    transform: none; 
+}
+#carrinho h2, #carrinho ul, #carrinho p {
+    text-align: center; 
+}
+img {
+    max-width: 100%;
+    height: auto;
+}
+#carrinho {
+    position: fixed;
+    top: 60px;
+    right: 20px;
+    width: 250px;
+    background: white;
+    border-radius: 10px;
+    padding: 15px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+.modal {
+    display: flex; 
+    position: fixed;
+    z-index: 1000;
+    left: 50%;
+    top: 50%;
+    width: 400px;
+    height: 300px;
+    background: white;
+    border-radius: 8px;
+    transform: translate(-50%, -50%);
+    padding: 20px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.modal-conteudo {
+    text-align: center;
+    width: 100%; 
+}
+
+.fechar {
+    position: absolute;
+    top: 10px;
+    right: 20px;
+    cursor: pointer;
+    font-size: 24px;
+}
+}

@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Marmitaria</title>
+    <link rel="stylesheet" href="style.css">
+    <meta name="description" content="width=device-width, initial-scale=1.0">
+</head>
+<body>
+    <header>
+        <h2>Marmitaria da Tetê</h2>
+        <nav>
+            <a href="#">Início</a>
+            <a href="#">Cardápio</a>
+            <a href="#">Sobre</a>
+            <a href="#">Contato</a>
+        </nav>
+        <button id="btnpecaagora">Peça Agora</button>
+        <button onclick="abrircarrinho()">🛒</button>
+    </header>
+    <div id="modal" class="modal">
+    <div class="modal-conteudo">
+    <span class="fechar" onclick="fecharModal()">&times;</span>
+    <p>Seu carrinho foi aberto!</p>
+    </div>
+</div>
+    
+</div>
+    <div id="carrinho" style="display:none;">
+        <h2>Seu Carrinho</h2>
+        <ul id="itens-carrinho"></ul>
+        <p id="total">Total: R$0,00</p>
+    </div>
+    <section class="banner">
+        <div class="texto">
+            <h1>A Melhor Marmitaria da Cidade!</h1>
+            <p>Marmitas feitas com amor</p>
+            <button>Ver Cardápio</button>
+            <button id="btnwhatsapp">WhatsApp</button>
+        </div>
+        <img src="https://img.freepik.com/fotos-gratis/vista-superior-comida-deliciosa-com-espaco-de-copia_23-2149182211.jpg?semt=ais_hybrid&w=740&q=80">
+
+    </section>
+
+    <section class="Produtos">
+        <div class="card">
+            <img src="https://img.freepik.com/fotos-premium/a-autentica-marmita-brasileira-mais-conhecida-como-marmitex-feita-com-comida-tradicional-do-brasil_496782-2499.jpg?semt=ais_hybrid&w=740&q=80">
+            <h3>Marmitex P</h3>
+            <p>R$ 20,00</p>
+            <button onclick="addcarrinho ('Marmitex P' , 20)">Pedir Agora</button>
+        </div>
+        <div class="card">
+            <img src="https://img.freepik.com/fotos-premium/a-autentica-marmita-brasileira-mais-conhecida-como-marmitex-feita-com-comida-tradicional-do-brasil_496782-2499.jpg?semt=ais_hybrid&w=740&q=80">
+            <h3>Marmitex M</h3>
+            <p>R$ 24,00</p>
+            <button onclick="addcarrinho ('Marmitex M' , 24)">Pedir Agora</button>
+        </div>
+        <div class="card">
+            <img src="https://img.freepik.com/fotos-premium/a-autentica-marmita-brasileira-mais-conhecida-como-marmitex-feita-com-comida-tradicional-do-brasil_496782-2499.jpg?semt=ais_hybrid&w=740&q=80">
+            <h3>Marmitex G</h3>
+            <p>R$ 26,00</p>
+            <button onclick="addcarrinho ('Marmitex G' , 26)">Pedir Agora</button>        </div>
+    </section>
+    <section class="final">
+        <h2>Bateu a fome?</h2>
+        <button onclick="enviarwhats()">Peça pelo WhatsApp</button>
+    </section>
+    <footer>
+        <p>© 2026 - Marmitaria</p>
+    </footer>
+    <script src="script.js"></script>
+    
+</body>
+</html>
